@@ -1,0 +1,176 @@
+body {
+  height: 100vh;
+  background-color: #efe5d5;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  margin: 40px;
+}
+
+h1 {
+  color: #591404;
+}
+
+#pesquisa {
+  position: relative;
+  width: 50%;
+  margin: auto;
+}
+
+#inputPesq {
+  width: 100%;
+  margin: auto;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: #d9caada0;
+  text-align: center;
+  color: #591404;
+  font-size: 16px;
+}
+
+#inputPesq:focus {
+  outline: none;
+  box-shadow: 0 0 5px #591404;
+  background-color: #efe5d590;
+}
+
+#bttPesq {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #59140495;
+  font-size: 20px;
+}
+
+#bttPesq:hover {
+  color: #591404;
+}
+
+#tarefas {
+  width: 60%;
+  margin: auto;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 4px #59140465;
+  background-color: #d9caada0;
+  text-align: center;
+}
+
+#inputTarefa {
+  padding: 5px;
+  width: 80%;
+  margin: 10px;
+  border: 2px solid #59140499;
+  border-radius: 20px;
+  border: none;
+  font-size: 1.2em;
+  text-align: center;
+  color: #591404;
+  background-color: #efe5d5;
+}
+
+#inputTarefa:focus {
+  outline: none;
+  box-shadow: 0 0 5px #591404;
+}
+
+#bttIncluir,
+#bttLimpar {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background-color: #59140495;
+  color: #efe5d5;
+}
+
+#bttIncluir:hover,
+#bttLimpar:hover {
+  background-color: #591404;
+}
+
+#mensagem {
+  color: #591404;
+  font-size: 1.2em;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+ul li {
+  background-color: #f4efe5;
+  color: #591404;
+  max-width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.bttConcluir {
+  background-color: #798252;
+  color: #efe5d5;
+  padding: 5px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.bttRemover {
+  background-color: #a34743;
+  color: #efe5d5;
+  padding: 5px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.bttEditar {
+  background-color: #331f19e2;
+  color: #efe5d5;
+  padding: 5px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.bttDesmarcar  {
+  background-color: #5a1a06;
+  color: #efe5d5;
+  padding: 5px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.bttConcluir:hover,
+.bttRemover:hover,
+.bttEditar:hover,
+.bttDesmarcar:hover {
+  background-color: #744d41;
+}

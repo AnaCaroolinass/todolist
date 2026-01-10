@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>To-Do List</title>
+</head>
+
+<body>
+  <header>
+    <h1>To-Do List</h1>
+    <div id="pesquisa">
+      <input type="text" name="inputPesq" id="inputPesq" placeholder="Pesquisar..." oninput="pesquisarTarefa()">
+      <button type="button" id="bttPesq" ><i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div id="tarefas">
+        <input type="text" name="inputTarefa" id="inputTarefa" placeholder="Digite a sua tarefa">
+        <button type="button" id="bttIncluir" onclick="adicionarTarefa()">Incluir</button>
+        <button type="button" id="bttLimpar" onclick="limparTarefas()">Limpar</button>
+        <p id="mensagem"></p>
+        <ul id="listaIncluido"></ul>
+        <ul id="listaConcluido"></ul>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
